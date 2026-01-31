@@ -1,4 +1,19 @@
-## Hi there 👋
+## Olá, Meu nome é Cristina Nascimento 😄
+![alt text](docs/banner.jpg)
+Sou uma nova desenvolvedora com foco em Angular e Java, gosto muito de resolver problemas com o meu computador
+
+
+## O que estudo?
+- Angular
+- Java
+- Spring Boot
+- Maven
+- SQL Server
+
+## Curiosidades sobre mim
+- Atualmente trabalho com elétrica
+- Sou desenvolvedora autônoma nas horas vagas 👩‍💻
+- Amo pizza 🍕🍕
 
 <!--
 **CristinaDevNascimento/CristinaDevNascimento** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
